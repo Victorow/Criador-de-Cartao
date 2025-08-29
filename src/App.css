@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Merriweather:wght@700&display=swap');
+
+:root {
+  --bg-color: #f4f6f9;
+  --main-content-bg: rgba(255, 255, 255, 0.95);
+  --heading-color: #2c3e50;
+  --label-color: #34495e;
+  --input-bg: #fdfefe;
+  --input-border: #c8d2d9;
+  --input-text: #2c3e50;
+  --placeholder-text: #aebbc7;
+  --shadow-color: rgba(0, 0, 0, 0.25);
+  --card-bg: #ffffff;
+  --card-text: #34495e;
+  --card-title-color: #3498db;
+
+  /* NOVAS CORES DOS BOTÕES (MODO CLARO) */
+  --btn-primary-bg: #3498db;
+  --btn-primary-hover: #2980b9;
+
+  --btn-secondary-bg: #e74c3c;
+  --btn-secondary-hover: #c0392b;
+  --social-github-bg: #333;
+  --social-linkedin-bg: #0077b5;
+}
+
+.dark-mode {
+  --bg-color: #1a202c;
+  --main-content-bg: rgba(26, 32, 44, 0.95);
+  --heading-color: #ffffff;
+  --label-color: #a0aec0;
+  --input-bg: #2d3748;
+  --input-border: #4a5568;
+  --input-text: #e2e8f0;
+  --placeholder-text: #718096;
+  --shadow-color: rgba(0, 0, 0, 0.6);
+  --card-bg: #2d3748;
+  --card-text: #e2e8f0;
+  --card-title-color: #63b3ed;
+
+  /* NOVAS CORES DOS BOTÕES (MODO ESCURO) */
+  --btn-primary-bg: #63b3ed;
+  --btn-primary-hover: #4299e1;
+
+  --btn-secondary-bg: #e53e3e;
+  --btn-secondary-hover: #c53030;
+  --social-github-bg: #4a5568;
+  --social-linkedin-bg: #2b6cb0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+.app-wrapper {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  transition: background-color 0.5s ease;
+}
+
+.back-to-menu-button {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  background-color: #2d3748;
+  color: #e2e8f0;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9em;
+  z-index: 100;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-menu-button:hover {
+  background-color: #4a5568;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 600px) {
+  .back-to-menu-button {
+    left: 20px;
+    top: 20px;
+  }
+}
+
+/* Ajusta a velocidade da animação de entrada da página */
+.animate__animated.animate__fadeIn {
+  --animate-duration: 0.6s;
+}
